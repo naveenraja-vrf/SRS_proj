@@ -26,7 +26,7 @@ const LoanList = () => {
           {loans.map(loan => (
             <div key={loan.id} className="loan-card">
               <div className="loan-name">{loan.name}</div>
-              <div className="loan-amount">${Number(loan.amount).toLocaleString()}</div>
+              <div className="loan-amount">Rs.{Number(loan.amount).toLocaleString()}</div>
               <span className={`loan-status ${getStatusClass(loan.status)}`}>
                 {loan.status}
               </span>
